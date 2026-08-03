@@ -1,0 +1,11 @@
+{
+  "name": "hussle-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "check": "node --check src/server.js && node --check src/lib/store.js && node --check src/lib/auth.js && node --check src/lib/analyze.js && node --check src/lib/search.js && node --check src/lib/importexport.js && node --check src/lib/reader.js && node --check src/data/seed.js",
+    "test": "node src/lib/search.js && node src/lib/importexport.js && node src/lib/reader.js"
+  }
+}

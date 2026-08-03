@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# expo / mobile
+.expo/
+.expo-shared/
+mobile/dist
+
+# web build output
+hussle/dist
+
+# backend runtime data (contains sessions + hashed passwords)
+backend/storage/db.json
+backend/storage/db.json.tmp
+
+# local env files
+.env
+.env.*
+!.env.example
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# claude workspace
+.claude/
